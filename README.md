@@ -1,1 +1,0 @@
-# QA_avto-python_DZ-7_PageObject
